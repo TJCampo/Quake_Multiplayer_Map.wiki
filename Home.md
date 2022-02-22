@@ -1,3 +1,3 @@
 Welcome to the Junk Pit wiki!
 
-[Project Manifesto]()
+[Project Manifesto](https://github.com/TJCampo/Quake_Multiplayer_Map/wiki/Project-Manifesto)
