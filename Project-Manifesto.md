@@ -6,7 +6,10 @@ Players are trapped in a sunken landfill. A giant open hole in the ceiling above
 Tight corridors and close-quarters environments give the players a claustrophobic feeling which encourages them to venture out into the middle of the map where it opens up and gains much more verticality. This gives the player more freedom, both in theme and design. 
 
 ## 2D Level Design
-See the map [here](https://docs.google.com/drawings/d/1D8HjbzO15Zc3JVg6FvXjFQ7zofL4yjTOJFnBhlsQQDY/edit?usp=sharing).
+
+
+
+## Greybox based on 2D design. 
 
 ## Textures
 See [Textures](https://github.com/TJCampo/Quake_Multiplayer_Map/wiki/Textures).
