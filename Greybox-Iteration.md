@@ -1,11 +1,19 @@
 Here is a list of iterations I have made on the greybox.
 
+![aold2](https://user-images.githubusercontent.com/82006286/157328343-d111be08-4d0a-4df3-8edd-64242312af73.png)
+
 ![aupdate1](https://user-images.githubusercontent.com/82006286/157326379-14382f70-c76a-4317-9306-ab3afe6e9d0e.png)
 ### The pillars on the left were added to give the player a second method of getting onto the catwalk. The player is also encouraged to jump up there with health pickups. 
 
 
+![aold1 1](https://user-images.githubusercontent.com/82006286/157328420-49535f30-e2ca-4833-bc25-88f0d0d7244f.png)
+
 ![aupdate2](https://user-images.githubusercontent.com/82006286/157326541-e6d363d6-6b5a-4c12-931c-125192ac0024.png)
 ### Before, there was no wall which was a problem because players on the catwalk could easily shoot players below them. The wall prevents this, but players still get an advantage in the corner where the wall is broken. 
+
+
+
+![aold3](https://user-images.githubusercontent.com/82006286/157328606-28e784af-001a-4a29-9df0-40db80b05a65.png)
 
 ![aupdate3](https://user-images.githubusercontent.com/82006286/157326703-c459d3ee-7753-456b-a1af-fcdc7588343c.png)
 ### The cover here was not high enough to protect from enemy fire from the high ground. I made the cover more angular and raised its height. 
