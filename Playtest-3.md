@@ -2,7 +2,7 @@
 - Fully remade the map from the ground up, but kept the same design. 
 - Added texturing to make certain areas more distinct for players. 
 - Map is much larger. Props, cover, and other objects are properly scaled to the map. 
-- a new flank route on the 3rd floor has been added. 
+- A new flank route on the 3rd floor has been added. 
 
 
 
