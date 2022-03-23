@@ -1,3 +1,6 @@
+### Final Map
+The map is complete and you can now download it here.
+
 ### Youtube Walkthrough
 
 Here is a short video going over the map.
