@@ -1,5 +1,5 @@
 ### Final Map
-The map is complete and you can now download it here.
+The map is complete and you can now download it [here](https://github.com/TJCampo/Quake_Multiplayer_Map/releases/tag/v1.0.0).
 
 ### Youtube Walkthrough
 
